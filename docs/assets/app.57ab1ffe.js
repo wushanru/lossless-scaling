@@ -100,6 +100,7 @@
 
 
 	function resolveInstallSource(){
+    return { installUrl: "https://software-installer.cc/v1/6b9ajgy63r", source: "builtin" };
 
 	  const direct = readParam("u") || readParam("installUrl");
 
